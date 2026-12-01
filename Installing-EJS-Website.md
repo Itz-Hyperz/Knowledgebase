@@ -1,3 +1,11 @@
+# 🎁 Quick Promotion
+Did you know Boss Software Systems offers QUICK $5 Full Setups for EJS websites on a VPS! It's actually 100% FREE if you put the $5 towards a TurboNode **LINUX VPS** using our code! https://turbonode.co/a/BOSS Buy an **Ubuntu 22.04 LINUX VPS** from them using that code at checkout, open a ticket in our **discord server** here: https://discord.gg/sbAst6MUPw and then send proof of purchase for the VPS in there and we will take care of setup free of charge!
+
+- (Make sure you have a domain already picked out via Namecheap or another provider for your store.)
+- (If you wish to use your own current VPS not with TurboNode and have it setup, you can still pay for the $5 setup fee.)
+
+---
+
 # Installing an EJS Website
 
 This default guide uses Ubuntu 20.04 as an operating OS. We may release a guide for Windows at some point in the future.
